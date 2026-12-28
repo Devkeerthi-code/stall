@@ -164,8 +164,6 @@ Without `BLOB_READ_WRITE_TOKEN`, photos are saved to `public/uploads/` (git-igno
 5. Run the migrations against Neon once from your machine: `DATABASE_URL=<neon url> npm run db:migrate` (and `npm run db:seed` if you want the demo shops).
 6. Deploy, open `/signup`, create your stall, then sign in with an `ADMIN_EMAILS` address to reach `/admin`.
 
-Add the live link at the top of this README.
-
 ### Static demo on GitHub Pages
 
 `.github/workflows/demo.yml` publishes `demo/` to GitHub Pages on every push to `main`. It is the real storefront (the same React components, CSS, cart pricing and WhatsApp message builder) bundled with esbuild:
