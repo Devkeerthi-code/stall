@@ -4,7 +4,7 @@ A free online catalogue for small Indian shops: customers browse everything you 
 
 **Try it now (no sign-up):** [devkeerthi-code.github.io/stall](https://devkeerthi-code.github.io/stall/): browse the two DEMO shops, fill an order slip and see the exact WhatsApp message.
 
-**Full app:** TODO: add the Vercel link after deploying.
+**Full app:** not hosted yet. [Run it locally](#how-to-run-locally) or [deploy your own](#deploy).
 
 ## Who is this for and what problem does it solve?
 
@@ -164,7 +164,7 @@ Without `BLOB_READ_WRITE_TOKEN`, photos are saved to `public/uploads/` (git-igno
 5. Run the migrations against Neon once from your machine: `DATABASE_URL=<neon url> npm run db:migrate` (and `npm run db:seed` if you want the demo shops).
 6. Deploy, open `/signup`, create your stall, then sign in with an `ADMIN_EMAILS` address to reach `/admin`.
 
-TODO: add the live link at the top of this README.
+Add the live link at the top of this README.
 
 ### Static demo on GitHub Pages
 
